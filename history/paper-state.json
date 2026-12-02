@@ -1,10 +1,10 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1796180400000,
+      "last_closed_open_ms": 1796223600000,
       "portfolios": {
         "grid": {
-          "bars": 319,
+          "bars": 320,
           "cash": "986.0112856807441927641731159",
           "cost_basis": "0",
           "entry_price": null,
@@ -20,11 +20,11 @@
           "wins": 3
         },
         "momentum": {
-          "bars": 319,
+          "bars": 320,
           "cash": "955.6326338668370717666692740",
           "cost_basis": "24.930880098083820000000000",
           "entry_price": "59347.368855000000",
-          "exposure_bars": 55,
+          "exposure_bars": 56,
           "fees": "0.2717718418612143198573053159",
           "losses": 6,
           "max_drawdown_pct": "1.970282490594438823333072600",
@@ -38,10 +38,10 @@
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1796180400000,
+      "last_closed_open_ms": 1796223600000,
       "portfolios": {
         "grid": {
-          "bars": 319,
+          "bars": 320,
           "cash": "960.7831841667451200510030633",
           "cost_basis": "0",
           "entry_price": null,
@@ -57,7 +57,7 @@
           "wins": 3
         },
         "momentum": {
-          "bars": 319,
+          "bars": 320,
           "cash": "979.2835845945972194950256023",
           "cost_basis": "0",
           "entry_price": null,
@@ -75,10 +75,10 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1796180400000,
+      "last_closed_open_ms": 1796223600000,
       "portfolios": {
         "grid": {
-          "bars": 319,
+          "bars": 320,
           "cash": "992.2261406740358206593445984",
           "cost_basis": "0",
           "entry_price": null,
@@ -94,11 +94,11 @@
           "wins": 5
         },
         "momentum": {
-          "bars": 319,
+          "bars": 320,
           "cash": "963.0750324675847058482319140",
           "cost_basis": "24.999269744178000000000000",
           "entry_price": "70.605285000000",
-          "exposure_bars": 68,
+          "exposure_bars": 69,
           "fees": "0.2176673735086832338164096647",
           "losses": 7,
           "max_drawdown_pct": "1.329412300978990852602048148",
