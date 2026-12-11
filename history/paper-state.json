@@ -1,14 +1,14 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1796976000000,
+      "last_closed_open_ms": 1796979600000,
       "portfolios": {
         "grid": {
-          "bars": 355,
+          "bars": 356,
           "cash": "740.9851303260977613744916282",
           "cost_basis": "247.0609131782662113896814877",
           "entry_price": "48887.841705000000",
-          "exposure_bars": 208,
+          "exposure_bars": 209,
           "fees": "0.4874985060946794300284953706",
           "losses": 7,
           "max_drawdown_pct": "2.720737923745305169448264895",
@@ -20,7 +20,7 @@
           "wins": 5
         },
         "momentum": {
-          "bars": 355,
+          "bars": 356,
           "cash": "973.1934171789413117666692740",
           "cost_basis": "0",
           "entry_price": null,
@@ -38,14 +38,14 @@
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1796976000000,
+      "last_closed_open_ms": 1796979600000,
       "portfolios": {
         "grid": {
-          "bars": 355,
+          "bars": 356,
           "cash": "720.5393489658505027822497473",
           "cost_basis": "240.2438352008946172687533160",
           "entry_price": "1470.795030000000",
-          "exposure_bars": 199,
+          "exposure_bars": 200,
           "fees": "0.4141845998962041023040244775",
           "losses": 5,
           "max_drawdown_pct": "5.437575065509039703337592620",
@@ -57,7 +57,7 @@
           "wins": 3
         },
         "momentum": {
-          "bars": 355,
+          "bars": 356,
           "cash": "979.2835845945972194950256023",
           "cost_basis": "0",
           "entry_price": null,
@@ -75,26 +75,26 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1796976000000,
+      "last_closed_open_ms": 1796979600000,
       "portfolios": {
         "grid": {
-          "bars": 355,
-          "cash": "982.051542754981009308348535",
-          "cost_basis": "21.054990286026000000000000",
-          "entry_price": "60.840405000000",
+          "bars": 356,
+          "cash": "1001.894584882675009308348535",
+          "cost_basis": "0",
+          "entry_price": null,
           "exposure_bars": 187,
-          "fees": "0.4424393736485401319539949658",
-          "losses": 8,
+          "fees": "0.4464087759545401319539949658",
+          "losses": 9,
           "max_drawdown_pct": "2.349483510701771739723318653",
           "peak_equity": "1003.106533041007009308348535",
-          "slippage_cost": "1.106094334140466022388853088",
-          "trades": 29,
-          "turnover_usd": "2212.196868242700659769974830",
-          "units": "0.34600000",
+          "slippage_cost": "1.116022804140466022388853088",
+          "trades": 30,
+          "turnover_usd": "2232.043879772700659769974830",
+          "units": "0",
           "wins": 6
         },
         "momentum": {
-          "bars": 355,
+          "bars": 356,
           "cash": "983.9071531306947058482319140",
           "cost_basis": "0",
           "entry_price": null,
