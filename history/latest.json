@@ -2,20 +2,29 @@
   "actual_earnings_usd": 0,
   "errors": [],
   "funding_observations": 3,
-  "generated_at_utc": "2026-12-14T17:51:02.254970+00:00",
+  "generated_at_utc": "2026-12-15T14:17:18.168835+00:00",
   "positive_unverified": 0,
   "real_trades": 0,
-  "run_url": "https://github.com/jimmarkunas/get-rich-or-die-trying/actions/runs/49352802933",
+  "run_url": "https://github.com/jimmarkunas/get-rich-or-die-trying/actions/runs/49560896571",
   "spread_status_counts": {
-    "reject_insufficient_ask_depth": 4,
-    "reject_not_positive_after_buffers": 14
+    "reject_insufficient_bid_depth": 2,
+    "reject_not_positive_after_buffers": 16
   },
   "status": "SIMULATION_ONLY",
   "top_3_spread_estimates": [
     {
       "buy": "kraken",
+      "coin": "SOL",
+      "indicative_net_usd": "-2.117857",
+      "required_prefunding_usd_or_equivalent": "300.000000",
+      "sell": "binance_us",
+      "status": "reject_not_positive_after_buffers",
+      "verified_profit_usd": null
+    },
+    {
+      "buy": "kraken",
       "coin": "BTC",
-      "indicative_net_usd": "-2.088172",
+      "indicative_net_usd": "-2.123034",
       "required_prefunding_usd_or_equivalent": "300.000000",
       "sell": "binance_us",
       "status": "reject_not_positive_after_buffers",
@@ -24,16 +33,7 @@
     {
       "buy": "kraken",
       "coin": "ETH",
-      "indicative_net_usd": "-2.107555",
-      "required_prefunding_usd_or_equivalent": "300.000000",
-      "sell": "binance_us",
-      "status": "reject_not_positive_after_buffers",
-      "verified_profit_usd": null
-    },
-    {
-      "buy": "kraken",
-      "coin": "SOL",
-      "indicative_net_usd": "-2.117857",
+      "indicative_net_usd": "-2.128610",
       "required_prefunding_usd_or_equivalent": "300.000000",
       "sell": "binance_us",
       "status": "reject_not_positive_after_buffers",
@@ -44,10 +44,10 @@
   "us_funding": [
     {
       "base_coin": "BTC",
-      "estimated_gross_one_interval_usd": "0.046690",
-      "estimated_rate": "0.0001",
-      "indicative_total_cash_before_costs_usd": "536.938910",
-      "minimum_contract_notional_usd": "466.903400",
+      "estimated_gross_one_interval_usd": "0.826214",
+      "estimated_rate": "0.0018212556",
+      "indicative_total_cash_before_costs_usd": "521.698190",
+      "minimum_contract_notional_usd": "453.650600",
       "minimum_futures_contract_btc": "0.01",
       "minimum_futures_contract_units": "0.01",
       "product": "BTCUC",
@@ -56,10 +56,10 @@
     },
     {
       "base_coin": "ETH",
-      "estimated_gross_one_interval_usd": "0.072142",
-      "estimated_rate": "0.0001",
-      "indicative_total_cash_before_costs_usd": "829.627250",
-      "minimum_contract_notional_usd": "721.415000",
+      "estimated_gross_one_interval_usd": "-1.935162",
+      "estimated_rate": "-0.0027829846",
+      "indicative_total_cash_before_costs_usd": "799.658250",
+      "minimum_contract_notional_usd": "695.355000",
       "minimum_futures_contract_btc": null,
       "minimum_futures_contract_units": "0.5",
       "product": "ETHUI",
@@ -68,10 +68,10 @@
     },
     {
       "base_coin": "SOL",
-      "estimated_gross_one_interval_usd": "0.028445",
+      "estimated_gross_one_interval_usd": "0.028015",
       "estimated_rate": "0.0001",
-      "indicative_total_cash_before_costs_usd": "327.117500",
-      "minimum_contract_notional_usd": "284.450000",
+      "indicative_total_cash_before_costs_usd": "322.172500",
+      "minimum_contract_notional_usd": "280.150000",
       "minimum_futures_contract_btc": null,
       "minimum_futures_contract_units": "5",
       "product": "SOLUS",
