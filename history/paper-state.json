@@ -1,10 +1,10 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1797624000000,
+      "last_closed_open_ms": 1797631200000,
       "portfolios": {
         "grid": {
-          "bars": 378,
+          "bars": 379,
           "cash": "966.3314815492179327236083690",
           "cost_basis": "0",
           "entry_price": null,
@@ -20,48 +20,48 @@
           "wins": 5
         },
         "momentum": {
-          "bars": 378,
-          "cash": "972.4335620344343917666692740",
-          "cost_basis": "0",
-          "entry_price": null,
-          "exposure_bars": 81,
-          "fees": "0.3036120716638943198573053159",
+          "bars": 379,
+          "cash": "954.0830037966623917666692740",
+          "cost_basis": "18.350558237772000000000000",
+          "entry_price": "45867.222150000000",
+          "exposure_bars": 82,
+          "fees": "0.3072814494358943198573053159",
           "losses": 9,
-          "max_drawdown_pct": "2.756643796556560823333072600",
+          "max_drawdown_pct": "2.758185620333760823333072600",
           "peak_equity": "1000",
-          "slippage_cost": "0.7590235532091506265024415469",
-          "trades": 22,
-          "turnover_usd": "1518.060358319471599286526579",
-          "units": "0",
+          "slippage_cost": "0.7681924132091506265024415469",
+          "trades": 23,
+          "turnover_usd": "1536.407247179471599286526579",
+          "units": "0.00040000",
           "wins": 2
         }
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1797624000000,
+      "last_closed_open_ms": 1797631200000,
       "portfolios": {
         "grid": {
-          "bars": 378,
-          "cash": "921.8451553901408423941299740",
-          "cost_basis": "20.500236174389400000000000",
-          "entry_price": "1433.296290000000",
+          "bars": 379,
+          "cash": "943.5492230737677423941299740",
+          "cost_basis": "0",
+          "entry_price": null,
           "exposure_bars": 214,
-          "fees": "0.4626539098218472988657128605",
+          "fees": "0.4669955916949472988657128605",
           "losses": 6,
           "max_drawdown_pct": "6.896508611449686896205409463",
           "peak_equity": "1004.718259912344530662206984",
-          "slippage_cost": "1.156615640660853403050056163",
-          "trades": 19,
-          "turnover_usd": "2313.269549109236494328564304",
-          "units": "0.01430000",
-          "wins": 3
+          "slippage_cost": "1.167475275160853403050056163",
+          "trades": 20,
+          "turnover_usd": "2334.977958474736494328564304",
+          "units": "0",
+          "wins": 4
         },
         "momentum": {
-          "bars": 378,
+          "bars": 379,
           "cash": "959.3561711728500194950256023",
           "cost_basis": "19.927413421747200000000000",
           "entry_price": "1486.823040000000",
-          "exposure_bars": 63,
+          "exposure_bars": 64,
           "fees": "0.3224813889296873128047132267",
           "losses": 6,
           "max_drawdown_pct": "2.675307682155397801101169009",
@@ -75,14 +75,14 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1797624000000,
+      "last_closed_open_ms": 1797631200000,
       "portfolios": {
         "grid": {
-          "bars": 378,
+          "bars": 379,
           "cash": "882.7577401305454693083485350",
           "cost_basis": "119.1368447521295400000000000",
           "entry_price": "55.367670000000",
-          "exposure_bars": 192,
+          "exposure_bars": 193,
           "fees": "0.4702313803840801319539949658",
           "losses": 9,
           "max_drawdown_pct": "2.349483510701771739723318653",
@@ -94,11 +94,11 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 378,
+          "bars": 379,
           "cash": "737.1979412467128438508815239",
           "cost_basis": "245.7981801569978619973503901",
           "entry_price": "57.168570000000",
-          "exposure_bars": 95,
+          "exposure_bars": 96,
           "fees": "0.2954360534528687691088212604",
           "losses": 10,
           "max_drawdown_pct": "1.908901809081669803591217700",
