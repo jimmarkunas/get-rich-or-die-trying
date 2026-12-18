@@ -1,10 +1,10 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1797580800000,
+      "last_closed_open_ms": 1797598800000,
       "portfolios": {
         "grid": {
-          "bars": 374,
+          "bars": 375,
           "cash": "966.3314815492179327236083690",
           "cost_basis": "0",
           "entry_price": null,
@@ -20,7 +20,7 @@
           "wins": 5
         },
         "momentum": {
-          "bars": 374,
+          "bars": 375,
           "cash": "972.4335620344343917666692740",
           "cost_basis": "0",
           "entry_price": null,
@@ -38,14 +38,14 @@
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1797580800000,
+      "last_closed_open_ms": 1797598800000,
       "portfolios": {
         "grid": {
-          "bars": 374,
+          "bars": 375,
           "cash": "921.8451553901408423941299740",
           "cost_basis": "20.500236174389400000000000",
           "entry_price": "1433.296290000000",
-          "exposure_bars": 210,
+          "exposure_bars": 211,
           "fees": "0.4626539098218472988657128605",
           "losses": 6,
           "max_drawdown_pct": "6.896508611449686896205409463",
@@ -57,7 +57,7 @@
           "wins": 3
         },
         "momentum": {
-          "bars": 374,
+          "bars": 375,
           "cash": "979.2835845945972194950256023",
           "cost_basis": "0",
           "entry_price": null,
@@ -75,14 +75,14 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1797580800000,
+      "last_closed_open_ms": 1797598800000,
       "portfolios": {
         "grid": {
-          "bars": 374,
+          "bars": 375,
           "cash": "882.7577401305454693083485350",
           "cost_basis": "119.1368447521295400000000000",
           "entry_price": "55.367670000000",
-          "exposure_bars": 188,
+          "exposure_bars": 189,
           "fees": "0.4702313803840801319539949658",
           "losses": 9,
           "max_drawdown_pct": "2.349483510701771739723318653",
@@ -94,7 +94,7 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 374,
+          "bars": 375,
           "cash": "982.9961214037107058482319140",
           "cost_basis": "0",
           "entry_price": null,
