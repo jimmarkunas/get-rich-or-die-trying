@@ -1,10 +1,10 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1798707600000,
+      "last_closed_open_ms": 1798729200000,
       "portfolios": {
         "grid": {
-          "bars": 468,
+          "bars": 469,
           "cash": "967.1092322548840927236083690",
           "cost_basis": "0",
           "entry_price": null,
@@ -20,14 +20,14 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 468,
+          "bars": 469,
           "cash": "950.4019829516634060237666499",
           "cost_basis": "19.356864660012240000000000",
           "entry_price": "50928.931740000000",
-          "exposure_bars": 113,
+          "exposure_bars": 114,
           "fees": "0.4337358516703600230260254625",
           "losses": 10,
-          "max_drawdown_pct": "3.059638270543524612616650450",
+          "max_drawdown_pct": "3.081307804833659397623335010",
           "peak_equity": "1000",
           "slippage_cost": "1.084327609187503187882372325",
           "trades": 29,
@@ -38,10 +38,10 @@
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1798707600000,
+      "last_closed_open_ms": 1798729200000,
       "portfolios": {
         "grid": {
-          "bars": 468,
+          "bars": 469,
           "cash": "944.1404931309298423941299740",
           "cost_basis": "0",
           "entry_price": null,
@@ -57,14 +57,14 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 468,
+          "bars": 469,
           "cash": "957.4621585422631194950256023",
           "cost_basis": "22.065002901156600000000000",
           "entry_price": "1646.312745000000",
-          "exposure_bars": 81,
+          "exposure_bars": 82,
           "fees": "0.3485225550165873128047132267",
           "losses": 7,
-          "max_drawdown_pct": "2.675307682155397801101169009",
+          "max_drawdown_pct": "2.713907772884816914163656904",
           "peak_equity": "1006.185797099406978161920266",
           "slippage_cost": "0.8712960580357571108777627439",
           "trades": 19,
@@ -75,10 +75,10 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1798707600000,
+      "last_closed_open_ms": 1798729200000,
       "portfolios": {
         "grid": {
-          "bars": 468,
+          "bars": 469,
           "cash": "1012.418207746308357354430360",
           "cost_basis": "0",
           "entry_price": null,
@@ -94,7 +94,7 @@
           "wins": 8
         },
         "momentum": {
-          "bars": 468,
+          "bars": 469,
           "cash": "983.0412075896337304467298986",
           "cost_basis": "0",
           "entry_price": null,
