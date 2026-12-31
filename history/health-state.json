@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-31T22:38:35.295777+00:00",
+  "checked_at_utc": "2026-12-31T22:38:50.276585+00:00",
   "live_trades": 0,
   "max_lag_hours": 2.0,
   "reason": "paper-state freshness, not profitability",
-  "status": "stale",
+  "status": "healthy",
   "symbols": {
     "BTCUSD": {
-      "closed_bar_open_utc": "2026-12-31T17:00:00+00:00",
-      "lag_after_close_hours": 4.643,
-      "status": "stale"
+      "closed_bar_open_utc": "2026-12-31T21:00:00+00:00",
+      "lag_after_close_hours": 0.647,
+      "status": "healthy"
     },
     "ETHUSD": {
-      "closed_bar_open_utc": "2026-12-31T17:00:00+00:00",
-      "lag_after_close_hours": 4.643,
-      "status": "stale"
+      "closed_bar_open_utc": "2026-12-31T21:00:00+00:00",
+      "lag_after_close_hours": 0.647,
+      "status": "healthy"
     },
     "SOLUSD": {
-      "closed_bar_open_utc": "2026-12-31T17:00:00+00:00",
-      "lag_after_close_hours": 4.643,
-      "status": "stale"
+      "closed_bar_open_utc": "2026-12-31T21:00:00+00:00",
+      "lag_after_close_hours": 0.647,
+      "status": "healthy"
     }
   }
 }
