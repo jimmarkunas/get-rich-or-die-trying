@@ -1,10 +1,10 @@
 {
   "symbols": {
     "BTCUSD": {
-      "last_closed_open_ms": 1798866000000,
+      "last_closed_open_ms": 1798876800000,
       "portfolios": {
         "grid": {
-          "bars": 480,
+          "bars": 481,
           "cash": "966.2334527062539127236083690",
           "cost_basis": "0",
           "entry_price": null,
@@ -20,7 +20,7 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 480,
+          "bars": 481,
           "cash": "969.0451508595059460237666499",
           "cost_basis": "0",
           "entry_price": null,
@@ -38,14 +38,14 @@
       }
     },
     "ETHUSD": {
-      "last_closed_open_ms": 1798866000000,
+      "last_closed_open_ms": 1798876800000,
       "portfolios": {
         "grid": {
-          "bars": 480,
+          "bars": 481,
           "cash": "922.9411998890836423941299740",
           "cost_basis": "21.199293241846200000000000",
           "entry_price": "1581.720465000000",
-          "exposure_bars": 249,
+          "exposure_bars": 250,
           "fees": "0.4796205418790472988657128605",
           "losses": 6,
           "max_drawdown_pct": "6.896508611449686896205409463",
@@ -57,14 +57,14 @@
           "wins": 6
         },
         "momentum": {
-          "bars": 480,
+          "bars": 481,
           "cash": "957.4621585422631194950256023",
           "cost_basis": "22.065002901156600000000000",
           "entry_price": "1646.312745000000",
-          "exposure_bars": 93,
+          "exposure_bars": 94,
           "fees": "0.3485225550165873128047132267",
           "losses": 7,
-          "max_drawdown_pct": "2.808942308529880192661219478",
+          "max_drawdown_pct": "2.813763286935641530499800988",
           "peak_equity": "1006.185797099406978161920266",
           "slippage_cost": "0.8712960580357571108777627439",
           "trades": 19,
@@ -75,14 +75,14 @@
       }
     },
     "SOLUSD": {
-      "last_closed_open_ms": 1798866000000,
+      "last_closed_open_ms": 1798876800000,
       "portfolios": {
         "grid": {
-          "bars": 480,
+          "bars": 481,
           "cash": "850.3183855568168073544303600",
           "cost_basis": "162.0998221894915500000000000",
           "entry_price": "59.179575000000",
-          "exposure_bars": 222,
+          "exposure_bars": 223,
           "fees": "0.6428106354712550014679489751",
           "losses": 10,
           "max_drawdown_pct": "2.349483510701771739723318653",
@@ -94,7 +94,7 @@
           "wins": 8
         },
         "momentum": {
-          "bars": 480,
+          "bars": 481,
           "cash": "983.0412075896337304467298986",
           "cost_basis": "0",
           "entry_price": null,
